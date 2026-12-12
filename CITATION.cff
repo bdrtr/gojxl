@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "gojxl: A pure-Go JPEG XL encoder, decoder and converter"
+abstract: "JPEG XL encoder, decoder and converter written in pure Go, with no cgo, no assembly and no WASM."
+authors:
+  - given-names: "Bedir Tuğra"
+    family-names: "Karaabalı"
+    orcid: "https://orcid.org/0009-0006-0534-4904"
+repository-code: "https://github.com/bdrtr/gojxl"
+license: BSD-3-Clause
+keywords: ["jpeg-xl", "image-codec", "image-compression", "go"]
